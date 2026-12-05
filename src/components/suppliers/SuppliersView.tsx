@@ -82,7 +82,7 @@ export const SuppliersView: React.FC = () => {
 
         <button
           onClick={handleOpenNew}
-          className="flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow-md shadow-blue-500/20"
+          className="flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white bisote text-xs font-bold"
         >
           <Plus className="w-4 h-4" />
           <span>Novo Fornecedor</span>
@@ -211,7 +211,7 @@ export const SuppliersView: React.FC = () => {
               <button onClick={() => setShowModal(false)} className="px-4 py-2 text-xs font-semibold text-slate-600">
                 Cancelar
               </button>
-              <button onClick={handleSave} className="px-4 py-2 text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 rounded-xl">
+              <button onClick={handleSave} className="px-4 py-2 text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 bisote">
                 Salvar Fornecedor
               </button>
             </div>

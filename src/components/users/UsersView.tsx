@@ -431,7 +431,7 @@ export const UsersView: React.FC = () => {
 
         <button
           onClick={handleOpenCreateModal}
-          className="flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow-md shadow-blue-500/20 active:scale-95 transition-all cursor-pointer shrink-0"
+          className="flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white bisote text-xs font-bold active:scale-95 transition-all cursor-pointer shrink-0"
         >
           <Plus className="w-4 h-4" />
           <span>Novo Usuário</span>
@@ -989,7 +989,7 @@ export const UsersView: React.FC = () => {
                 </button>
                 <button
                   type="submit"
-                  className="px-5 py-2 text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 rounded-xl shadow-md shadow-blue-500/20 cursor-pointer transition-all"
+                  className="px-5 py-2 text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 bisote cursor-pointer transition-all"
                 >
                   {editingUserId ? 'Salvar Alterações' : 'Cadastrar Usuário'}
                 </button>
@@ -1027,7 +1027,7 @@ export const UsersView: React.FC = () => {
               </button>
               <button
                 onClick={handleConfirmDelete}
-                className="w-1/2 py-2 text-xs font-bold text-white bg-red-600 hover:bg-red-700 rounded-xl shadow-md shadow-red-600/20 cursor-pointer"
+                className="w-1/2 py-2 text-xs font-bold text-white bg-red-600 hover:bg-red-700 rounded-xl cursor-pointer"
               >
                 Sim, Excluir
               </button>

@@ -77,7 +77,7 @@ export const ServicesView: React.FC = () => {
 
         <button
           onClick={handleOpenNew}
-          className="flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow-md shadow-blue-500/20"
+          className="flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white bisote text-xs font-bold"
         >
           <Plus className="w-4 h-4" />
           <span>Novo Serviço</span>
@@ -151,7 +151,7 @@ export const ServicesView: React.FC = () => {
             </p>
             <button
               onClick={handleOpenNew}
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow-md shadow-blue-500/20 active:scale-95 transition-all cursor-pointer"
+              className="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white bisote text-xs font-bold active:scale-95 transition-all cursor-pointer"
             >
               <Plus className="w-4 h-4" />
               <span>Cadastrar Primeiro Serviço</span>
@@ -234,7 +234,7 @@ export const ServicesView: React.FC = () => {
               </button>
               <button
                 onClick={handleSave}
-                className="px-4 py-2 text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 rounded-xl"
+                className="px-4 py-2 text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 bisote"
               >
                 Salvar Serviço
               </button>

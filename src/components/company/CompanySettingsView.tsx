@@ -141,7 +141,7 @@ export const CompanySettingsView: React.FC = () => {
           <button
             form="companyForm"
             type="submit"
-            className="flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow-md shadow-blue-500/20 active:scale-95 transition-all cursor-pointer"
+            className="flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white bisote text-xs font-bold active:scale-95 transition-all cursor-pointer"
           >
             <Save className="w-4 h-4" />
             <span>Salvar Dados</span>
@@ -446,7 +446,7 @@ export const CompanySettingsView: React.FC = () => {
 
             <button
               type="submit"
-              className="flex-1 sm:flex-none flex items-center justify-center gap-1.5 px-6 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow-md shadow-blue-500/20 active:scale-95 transition-all cursor-pointer"
+              className="flex-1 sm:flex-none flex items-center justify-center gap-1.5 px-6 py-2 bg-blue-600 hover:bg-blue-700 text-white bisote text-xs font-bold active:scale-95 transition-all cursor-pointer"
             >
               <Save className="w-4 h-4" />
               <span>Salvar Alterações</span>

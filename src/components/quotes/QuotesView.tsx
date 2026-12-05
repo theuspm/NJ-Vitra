@@ -349,7 +349,7 @@ export const QuotesView: React.FC<QuotesViewProps> = ({
               setErrorMessage('');
               setShowNewModal(true);
             }}
-            className="flex items-center gap-2 px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow-md shadow-blue-500/20 active:scale-95 transition-all cursor-pointer"
+            className="flex items-center gap-2 px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white bisote text-xs font-bold active:scale-95 transition-all cursor-pointer"
           >
             <Plus className="w-4 h-4" />
             <span>Novo Orçamento</span>
@@ -539,7 +539,7 @@ export const QuotesView: React.FC<QuotesViewProps> = ({
 
                   <button
                     onClick={() => setShowApprovalModal(true)}
-                    className="flex items-center gap-1.5 px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold shadow-md shadow-emerald-500/20 transition-all cursor-pointer"
+                    className="flex items-center gap-1.5 px-4 py-2 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl text-xs font-bold transition-all cursor-pointer"
                   >
                     <CheckCircle className="w-4 h-4" />
                     <span>Registrar Aceite do Cliente</span>
@@ -550,7 +550,7 @@ export const QuotesView: React.FC<QuotesViewProps> = ({
               {selectedQuote.status === 'APROVADO' && (
                 <button
                   onClick={handleConvertToOrder}
-                  className="flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow-md shadow-blue-500/20 active:scale-95 transition-all cursor-pointer"
+                  className="flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white bisote text-xs font-bold active:scale-95 transition-all cursor-pointer"
                 >
                   <ArrowRight className="w-4 h-4" />
                   <span>CONVERTER EM PEDIDO</span>
@@ -1374,7 +1374,7 @@ export const QuotesView: React.FC<QuotesViewProps> = ({
                   <button
                     type="button"
                     onClick={handleSaveQuote}
-                    className="flex-1 sm:flex-none px-6 py-2.5 bg-blue-600 hover:bg-blue-500 text-white rounded-xl text-xs font-bold shadow-lg shadow-blue-600/30 transition-all cursor-pointer"
+                    className="flex-1 sm:flex-none px-6 py-2.5 bg-blue-600 hover:bg-blue-500 text-white bisote text-xs font-bold transition-all cursor-pointer"
                   >
                     Emitir Orçamento
                   </button>
@@ -1421,7 +1421,7 @@ export const QuotesView: React.FC<QuotesViewProps> = ({
               </button>
               <button
                 onClick={handleConfirmApproval}
-                className="px-4 py-2 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 rounded-xl shadow-md shadow-emerald-600/20 cursor-pointer"
+                className="px-4 py-2 text-xs font-bold text-white bg-emerald-600 hover:bg-emerald-700 rounded-xl cursor-pointer"
               >
                 Confirmar Status: APROVADO
               </button>
@@ -1459,7 +1459,7 @@ export const QuotesView: React.FC<QuotesViewProps> = ({
               </button>
               <button
                 onClick={handleCreateNewVersion}
-                className="px-4 py-2 text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 rounded-xl cursor-pointer"
+                className="px-4 py-2 text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 bisote cursor-pointer"
               >
                 Criar Revisão
               </button>

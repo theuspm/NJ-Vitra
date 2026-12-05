@@ -128,19 +128,19 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   return (
     <div className="space-y-6">
       {/* Banner de Boas-Vindas Enxuto */}
-      <div className="relative overflow-hidden rounded-2xl bg-gradient-to-r from-slate-900 via-blue-950 to-slate-900 text-white p-6 shadow-xl border border-slate-800">
+      <div className="relative overflow-hidden bisote-lg bg-slate-900 text-white p-6 border border-slate-800">
         <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
             <div className="flex items-center gap-2">
-              <span className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 flex items-center gap-1.5">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+              <span className="px-2 py-0.5 text-[11px] font-mono font-semibold uppercase tracking-wider text-blue-300 border border-dashed border-blue-400/50 flex items-center gap-1.5">
+                <span className="w-1.5 h-1.5 bg-blue-300" />
                 Operação Local Ativa
               </span>
               <span className="text-xs text-slate-300">
                 {companySettings.tradingName || companySettings.name}
               </span>
             </div>
-            <h1 className="text-2xl font-black tracking-tight mt-2 text-white">
+            <h1 className="text-3xl font-extrabold mt-3 text-white">
               Painel Operacional & Vendas
             </h1>
             <p className="text-xs text-slate-300 mt-1 max-w-xl">
@@ -151,7 +151,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           <div className="flex flex-wrap items-center gap-2.5">
             <button
               onClick={onOpenNewQuote}
-              className="flex items-center gap-2 px-4 py-2.5 bg-blue-600 hover:bg-blue-500 text-white rounded-xl font-bold text-xs shadow-lg shadow-blue-600/30 transition-all active:scale-95 cursor-pointer"
+              className="flex items-center gap-2 px-4 py-2.5 bg-blue-600 hover:bg-blue-500 text-white bisote font-bold text-xs transition-all active:scale-95 cursor-pointer"
             >
               <Calculator className="w-4 h-4" />
               <span>Novo Orçamento</span>
@@ -174,8 +174,14 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
           </div>
         </div>
 
-        {/* Efeito visual decorativo */}
-        <div className="absolute -right-10 -bottom-10 w-64 h-64 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none" />
+        {/* Linha de cota decorativa, como em desenho técnico */}
+        <div aria-hidden="true" className="relative z-10 mt-5 flex items-center gap-2 text-[10px] font-mono text-slate-400">
+          <span className="w-px h-2.5 bg-slate-500" />
+          <span className="flex-1 h-px bg-slate-600" />
+          <span>m² · pedidos · cadastros</span>
+          <span className="flex-1 h-px bg-slate-600" />
+          <span className="w-px h-2.5 bg-slate-500" />
+        </div>
       </div>
 
       {/* Grid de KPIs Principais de Vendas */}

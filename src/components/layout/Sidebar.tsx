@@ -13,7 +13,6 @@ import {
   Wrench,
   Building2,
   Database,
-  Layers,
   HardDrive,
   Crown,
   Zap,
@@ -29,6 +28,7 @@ import {
 } from 'lucide-react';
 import { useVidracaria } from '../../context/VidracariaContext';
 import { useAuth } from '../../context/AuthContext';
+import { BrandMark } from './BrandMark';
 
 export type ActiveTab =
   | 'quotes'
@@ -172,7 +172,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
         }}
         className={`w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-medium transition-all cursor-pointer ${
           isActive
-            ? 'bg-blue-600 text-white shadow-md shadow-blue-600/30 font-bold'
+            ? 'bg-blue-600 text-white font-bold'
             : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
         }`}
       >
@@ -210,21 +210,19 @@ export const Sidebar: React.FC<SidebarProps> = ({
       >
         {/* Brand & Plano Ativo */}
         <div className="flex items-center gap-3 px-4 h-18 border-b border-slate-800 bg-slate-950/40">
-          <div className="flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-600 to-blue-600 text-white shadow-lg shadow-cyan-500/20 ring-1 ring-white/20 shrink-0">
-            <Layers className="w-5 h-5" />
-          </div>
+          <BrandMark size={38} />
           <div className="min-w-0 flex-1">
-            <div className="flex items-center gap-1.5">
-              <span className="font-black text-base tracking-tight text-white truncate">
-                Vidro<span className="text-cyan-400">Gestão</span>
+            <div className="flex flex-wrap items-center gap-x-1.5 gap-y-1">
+              <span className="font-extrabold text-base text-white [font-stretch:112%]">
+                VidroGestão<span className="text-amber-500">.</span>
               </span>
               {isPremium ? (
-                <span className="text-[9px] font-black tracking-wide uppercase px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/40 flex items-center gap-0.5 shrink-0">
-                  <Crown className="w-2.5 h-2.5 text-amber-400" />
+                <span className="text-[9px] font-black tracking-wide uppercase px-1.5 py-0.5 rounded bg-amber-500 text-slate-950 border border-amber-500 flex items-center gap-0.5 shrink-0">
+                  <Crown className="w-2.5 h-2.5" />
                   PREMIUM
                 </span>
               ) : (
-                <span className="text-[9px] font-bold tracking-wide uppercase px-1.5 py-0.5 rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/30 shrink-0">
+                <span className="text-[9px] font-bold tracking-wide uppercase px-1.5 py-0.5 rounded bg-transparent text-slate-300 border border-dashed border-slate-500 shrink-0">
                   BÁSICO
                 </span>
               )}
@@ -301,7 +299,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
               }}
               className={`w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-medium transition-all cursor-pointer ${
                 activeTab === 'company'
-                  ? 'bg-blue-600 text-white shadow-md shadow-blue-600/30 font-bold'
+                  ? 'bg-blue-600 text-white font-bold'
                   : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
               }`}
             >
@@ -322,7 +320,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
               }}
               className={`w-full flex items-center justify-between px-3 py-2 rounded-xl text-xs font-medium transition-all cursor-pointer ${
                 activeTab === 'database'
-                  ? 'bg-blue-600 text-white shadow-md shadow-blue-600/30 font-bold'
+                  ? 'bg-blue-600 text-white font-bold'
                   : 'text-slate-300 hover:text-white hover:bg-slate-800/60'
               }`}
             >
