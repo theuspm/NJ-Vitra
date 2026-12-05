@@ -168,7 +168,7 @@ export const ProductionView: React.FC = () => {
 
             <button
               onClick={() => setShowMeasurementModal(true)}
-              className="flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold transition-all"
+              className="flex items-center gap-1.5 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white bisote text-xs font-bold transition-all"
             >
               <Compass className="w-4 h-4" />
               <span>Registrar Medição In Loco</span>
@@ -351,7 +351,7 @@ export const ProductionView: React.FC = () => {
               </button>
               <button
                 onClick={handleSaveMeasurement}
-                className="px-4 py-2 text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 rounded-xl"
+                className="px-4 py-2 text-xs font-bold text-white bg-blue-600 hover:bg-blue-700 bisote"
               >
                 Salvar Medição
               </button>

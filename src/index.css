@@ -1,1 +1,175 @@
 @import "tailwindcss";
+
+/*
+ * Identidade visual "Bisotê" — VidroGestão
+ * Inspirada na vidraçaria: verde da borda do vidro float, alumínio,
+ * grafite, laranja das ventosas/etiquetas e o desenho técnico (cotas).
+ * As escalas abaixo substituem as cores padrão do Tailwind, então todas
+ * as classes existentes (slate-*, blue-*, ...) já usam a nova paleta.
+ */
+@theme {
+  /* Tipografia */
+  --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Cantos mais retos, como vidro lapidado */
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
+  --radius-xl: 4px;
+  --radius-2xl: 6px;
+  --radius-3xl: 8px;
+
+  /* Alumínio / Grafite (neutros) — substitui slate */
+  --color-slate-50: #f2f4f3;
+  --color-slate-100: #ecefed;
+  --color-slate-200: #dce2df;
+  --color-slate-300: #c9d3cf;
+  --color-slate-400: #9aa6a2;
+  --color-slate-500: #5f6b67;
+  --color-slate-600: #4a5551;
+  --color-slate-700: #3b4643;
+  --color-slate-800: #26302d;
+  --color-slate-900: #16201e;
+  --color-slate-950: #0d1412;
+
+  /* Verde Float (cor principal) — substitui blue e indigo */
+  --color-blue-50: #eef6f3;
+  --color-blue-100: #e2efeb;
+  --color-blue-200: #c2ddd5;
+  --color-blue-300: #93c4b7;
+  --color-blue-400: #5fa595;
+  --color-blue-500: #2a7d6d;
+  --color-blue-600: #0e5e54;
+  --color-blue-700: #0a4a42;
+  --color-blue-800: #093d37;
+  --color-blue-900: #08322e;
+  --color-blue-950: #041f1c;
+
+  --color-indigo-50: #eef6f3;
+  --color-indigo-100: #e2efeb;
+  --color-indigo-200: #c2ddd5;
+  --color-indigo-300: #93c4b7;
+  --color-indigo-400: #5fa595;
+  --color-indigo-500: #2a7d6d;
+  --color-indigo-600: #0e5e54;
+  --color-indigo-700: #0a4a42;
+  --color-indigo-800: #093d37;
+  --color-indigo-900: #08322e;
+  --color-indigo-950: #041f1c;
+
+  /* Cobalto (produção / informação) — substitui cyan */
+  --color-cyan-50: #eef3f9;
+  --color-cyan-100: #e4ecf5;
+  --color-cyan-200: #c8d7ea;
+  --color-cyan-300: #9db8d9;
+  --color-cyan-400: #6e95c2;
+  --color-cyan-500: #4775a8;
+  --color-cyan-600: #2d5b8c;
+  --color-cyan-700: #244a73;
+  --color-cyan-800: #1e3d5e;
+  --color-cyan-900: #19324c;
+  --color-cyan-950: #0f1f31;
+
+  /* Roxo também vira cobalto, para não sair da paleta */
+  --color-purple-50: #eef3f9;
+  --color-purple-100: #e4ecf5;
+  --color-purple-200: #c8d7ea;
+  --color-purple-300: #9db8d9;
+  --color-purple-400: #6e95c2;
+  --color-purple-500: #4775a8;
+  --color-purple-600: #2d5b8c;
+  --color-purple-700: #244a73;
+  --color-purple-800: #1e3d5e;
+  --color-purple-900: #19324c;
+  --color-purple-950: #0f1f31;
+
+  /* Âmbar Ventosa (destaques, alertas, Premium) — substitui amber */
+  --color-amber-50: #fdf4ec;
+  --color-amber-100: #fbeadf;
+  --color-amber-200: #f6d2ba;
+  --color-amber-300: #efb28a;
+  --color-amber-400: #e68d55;
+  --color-amber-500: #d9681e;
+  --color-amber-600: #b4541b;
+  --color-amber-700: #9a4613;
+  --color-amber-800: #7c3912;
+  --color-amber-900: #642f11;
+  --color-amber-950: #3a1907;
+
+  /* Musgo (sucesso / dinheiro) — substitui emerald, distinto do verde principal */
+  --color-emerald-50: #f1f6ee;
+  --color-emerald-100: #e1eddb;
+  --color-emerald-200: #c4dbb9;
+  --color-emerald-300: #9cc28c;
+  --color-emerald-400: #72a55f;
+  --color-emerald-500: #4c8239;
+  --color-emerald-600: #3f7231;
+  --color-emerald-700: #335b29;
+  --color-emerald-800: #2b4a23;
+  --color-emerald-900: #243d1f;
+  --color-emerald-950: #12210f;
+
+  /* Vermelho de erro/cancelado, levemente mais terroso */
+  --color-red-50: #fdf2f1;
+  --color-red-100: #fbe6e4;
+  --color-red-600: #b42318;
+  --color-red-700: #912018;
+  --color-red-800: #7a1c15;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-slate-50);
+    color: var(--color-slate-900);
+  }
+
+  /* Títulos em Archivo expandida, com cara de placa de oficina */
+  h1,
+  h2,
+  h3 {
+    font-stretch: 118%;
+    letter-spacing: -0.01em;
+  }
+
+  /* Números alinhados em tabelas e valores */
+  table,
+  input[type="number"] {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@layer components {
+  /* Canto chanfrado (bisotê) para botões principais, logo e destaques */
+  .bisote {
+    clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 0 100%);
+  }
+  .bisote-lg {
+    clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 16px, 100% 100%, 0 100%);
+  }
+
+  /* Etiqueta de corte: borda tracejada, fonte de medida */
+  .etiqueta {
+    border: 1px dashed var(--color-slate-400);
+    font-family: var(--font-mono);
+  }
+
+  /* Linha de cota usada para separar seções */
+  .cota {
+    position: relative;
+    height: 1px;
+    background: var(--color-slate-300);
+  }
+  .cota::before,
+  .cota::after {
+    content: "";
+    position: absolute;
+    top: -5px;
+    width: 1px;
+    height: 11px;
+    background: var(--color-slate-400);
+  }
+  .cota::before { left: 0; }
+  .cota::after { right: 0; }
+}

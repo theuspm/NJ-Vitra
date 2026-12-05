@@ -155,7 +155,7 @@ export const DatabaseView: React.FC = () => {
           <button
             onClick={handleExportBackup}
             disabled={isExporting}
-            className="flex items-center gap-2 px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow-md shadow-blue-500/20 active:scale-95 transition-all cursor-pointer"
+            className="flex items-center gap-2 px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white bisote text-xs font-bold active:scale-95 transition-all cursor-pointer"
           >
             <Download className="w-4 h-4" />
             <span>{isExporting ? 'Exportando...' : 'Exportar Backup (.JSON)'}</span>

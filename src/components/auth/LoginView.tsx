@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import {
-  Layers,
   Lock,
   Mail,
   ArrowRight,
@@ -8,6 +7,7 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
+import { BrandMark } from '../layout/BrandMark';
 
 export const LoginView: React.FC = () => {
   const { loginWithEmail } = useAuth();
@@ -35,22 +35,28 @@ export const LoginView: React.FC = () => {
   return (
     <div className="min-h-screen w-full flex items-center justify-center bg-slate-950 p-4 sm:p-6 relative overflow-y-auto font-sans">
       {/* Iluminação de fundo */}
-      <div className="fixed -top-40 -left-40 w-96 h-96 bg-cyan-600/20 rounded-full blur-3xl pointer-events-none" />
-      <div className="fixed -bottom-40 -right-40 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl pointer-events-none" />
+      {/* Fundo: grade técnica discreta, como papel de desenho de vidraceiro */}
+      <div
+        aria-hidden="true"
+        className="fixed inset-0 pointer-events-none opacity-[0.07]"
+        style={{
+          backgroundImage:
+            'linear-gradient(#7FD1BF 1px, transparent 1px), linear-gradient(90deg, #7FD1BF 1px, transparent 1px)',
+          backgroundSize: '32px 32px',
+        }}
+      />
 
       <div className="w-full max-w-md relative z-10 my-6">
-        <div className="bg-slate-900/95 backdrop-blur-xl border border-slate-800 rounded-3xl p-7 sm:p-9 shadow-2xl shadow-cyan-950/50">
+        <div className="bg-slate-900 border border-slate-800 bisote-lg p-7 sm:p-9 shadow-2xl">
           {/* Cabeçalho & Marca */}
           <div className="flex flex-col items-center text-center mb-8">
-            <div className="w-14 h-14 rounded-2xl bg-gradient-to-tr from-cyan-600 to-blue-600 flex items-center justify-center text-white shadow-xl shadow-cyan-500/25 ring-1 ring-white/20 mb-4">
-              <Layers className="w-7 h-7" />
-            </div>
+            <BrandMark size={56} className="mb-4" />
 
             <div className="flex items-center gap-2">
-              <span className="text-2xl font-black tracking-tight text-white">
-                Vidro<span className="text-cyan-400">Gestão</span>
+              <span className="text-2xl font-extrabold text-white [font-stretch:120%]">
+                VidroGestão<span className="text-amber-500">.</span>
               </span>
-              <span className="text-[10px] font-bold tracking-wider uppercase px-2 py-0.5 rounded-md bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+              <span className="text-[10px] font-bold tracking-wider uppercase px-2 py-0.5 font-mono bg-transparent text-blue-300 border border-dashed border-blue-400/60">
                 PRO
               </span>
             </div>
@@ -108,7 +114,7 @@ export const LoginView: React.FC = () => {
               <button
                 type="submit"
                 disabled={isLoading}
-                className="w-full flex items-center justify-center gap-2 py-3 bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white rounded-xl text-sm font-bold shadow-lg shadow-cyan-600/30 active:scale-[0.99] transition-all disabled:opacity-60 cursor-pointer"
+                className="w-full flex items-center justify-center gap-2 py-3 bg-blue-600 hover:bg-blue-500 text-white bisote text-sm font-bold active:scale-[0.99] transition-all disabled:opacity-60 cursor-pointer"
               >
                 <span>
                   {isLoading ? 'Autenticando acesso...' : 'Entrar no Sistema'}

@@ -236,7 +236,7 @@ export const Header: React.FC<HeaderProps> = ({
         {/* Botão Novo Orçamento Principal */}
         <button
           onClick={onOpenNewQuote}
-          className="flex items-center gap-1.5 px-3.5 py-2 bg-blue-600 hover:bg-blue-700 text-white rounded-xl text-xs font-bold shadow-sm shadow-blue-500/20 active:scale-95 transition-all cursor-pointer"
+          className="flex items-center gap-1.5 px-3.5 py-2 bg-blue-600 hover:bg-blue-700 text-white bisote text-xs font-bold active:scale-95 transition-all cursor-pointer"
         >
           <Plus className="w-4 h-4" />
           <span className="hidden sm:inline">Novo Orçamento</span>
